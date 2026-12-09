@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Classic Oversized Cotton T-Shirt",
+    "description": "Heavyweight 260gsm combed organic cotton jersey with dropped shoulders, clean ribbed crew neckline, and a relaxed boxy drape for daily wear.",
+    "price": 48,
+    "stock": 34,
+    "category": "tops",
+    "subCategory": "t-shirts",
+    "brand": "THREADLY Essentials",
+    "images": [
+      "/images/products/oversized-tshirt.jpg"
+    ],
+    "variants": ["Charcoal - S", "Charcoal - M", "Charcoal - L", "Charcoal - XL"],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Essential White Linen Shirt",
+    "description": "Breathable 100% washed European flax linen shirt featuring natural mother-of-pearl buttons, a soft point collar, and a relaxed tailored silhouette.",
+    "price": 88,
+    "stock": 22,
+    "category": "tops",
+    "subCategory": "shirts",
+    "brand": "THREADLY Atelier",
+    "images": [
+      "/images/products/white-linen-shirt.jpg"
+    ],
+    "variants": ["White - S", "White - M", "White - L", "White - XL"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Urban Relaxed Fit Hoodie",
+    "description": "420gsm brushed loopback French terry hoodie in muted sage olive with double-lined hood, clean kangaroo pocket, and structured rib trim.",
+    "price": 96,
+    "stock": 18,
+    "category": "outerwear",
+    "subCategory": "hoodies",
+    "brand": "THREADLY Studio",
+    "images": [
+      "/images/products/relaxed-hoodie.jpg"
+    ],
+    "variants": ["Olive - S", "Olive - M", "Olive - L", "Olive - XL"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Minimal Beige Sweatshirt",
+    "description": "Midweight brushed organic cotton crewneck sweatshirt in warm sand oatmeal, finished with subtle raglan seams and a lived-in soft wash.",
+    "price": 78,
+    "stock": 26,
+    "category": "outerwear",
+    "subCategory": "sweatshirts",
+    "brand": "THREADLY Essentials",
+    "images": [
+      "/images/products/beige-sweatshirt.jpg"
+    ],
+    "variants": ["Sand - S", "Sand - M", "Sand - L", "Sand - XL"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Classic Denim Jacket",
+    "description": "13.5oz organic cotton twill denim jacket in vintage mid-indigo wash with matte copper shank buttons, welt pockets, and adjustable waist tabs.",
+    "price": 138,
+    "stock": 14,
+    "category": "outerwear",
+    "subCategory": "jackets",
+    "brand": "THREADLY Archive",
+    "images": [
+      "/images/products/denim-jacket.jpg"
+    ],
+    "variants": ["Indigo - S", "Indigo - M", "Indigo - L", "Indigo - XL"],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Everyday Straight Fit Jeans",
+    "description": "Mid-rise straight-leg jeans cut from 12.5oz Japanese cotton denim with subtle natural fade, classic five-pocket construction, and clean hem.",
+    "price": 112,
+    "stock": 24,
+    "category": "bottoms",
+    "subCategory": "denim",
+    "brand": "THREADLY Archive",
+    "images": [
+      "/images/products/straight-jeans.jpg"
+    ],
+    "variants": ["30x30", "32x30", "32x32", "34x32"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Premium Cotton Polo T-Shirt",
+    "description": "Fine-knit cotton piqué polo in warm stone ivory with a flat-knit collar, two-button tonal placket, and breathable side-vented hem.",
+    "price": 64,
+    "stock": 29,
+    "category": "tops",
+    "subCategory": "polos",
+    "brand": "THREADLY Essentials",
+    "images": [
+      "/images/products/cotton-polo.jpg"
+    ],
+    "variants": ["Ivory - S", "Ivory - M", "Ivory - L", "Ivory - XL"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Women's Ribbed Knit Top",
+    "description": "Fine-gauge merino and organic cotton blend ribbed knit top in muted olive sage, sculpted for a close yet breathable everyday fit.",
+    "price": 68,
+    "stock": 19,
+    "category": "tops",
+    "subCategory": "knitwear",
+    "brand": "THREADLY Atelier",
+    "images": [
+      "/images/products/ribbed-knit-top.jpg"
+    ],
+    "variants": ["Olive - XS", "Olive - S", "Olive - M", "Olive - L"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Casual Summer Dress",
+    "description": "Unlined warm-weather midi dress crafted from airy sand-cream linen-cotton blend with slender straps, side pockets, and effortless fluid drape.",
+    "price": 118,
+    "stock": 16,
+    "category": "dresses",
+    "subCategory": "day-dresses",
+    "brand": "THREADLY Atelier",
+    "images": [
+      "/images/products/summer-dress.jpg"
+    ],
+    "variants": ["Cream - XS", "Cream - S", "Cream - M", "Cream - L"],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Relaxed Fit Cargo Pants",
+    "description": "Garment-dyed cotton twill cargo trousers in muted olive drab with streamlined bellows pockets, articulated knees, and relaxed straight leg.",
+    "price": 98,
+    "stock": 4,
+    "category": "bottoms",
+    "subCategory": "trousers",
+    "brand": "THREADLY Studio",
+    "images": [
+      "/images/products/cargo-pants.jpg"
+    ],
+    "variants": ["Olive - S", "Olive - M", "Olive - L", "Olive - XL"],
+    "rating": 4.7,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Tailored Wool Blend Overcoat",
+    "description": "Single-breasted charcoal wool-blend overcoat with structured notched lapels, horn buttons, and smooth cupro lining for transitional layering.",
+    "price": 245,
+    "stock": 9,
+    "category": "outerwear",
+    "subCategory": "coats",
+    "brand": "THREADLY Atelier",
+    "images": [
+      "/images/products/wool-overcoat.jpg"
+    ],
+    "variants": ["Charcoal - S", "Charcoal - M", "Charcoal - L"],
+    "rating": 4.9,
+    "numReviews": 0,
+    "isActive": true
+  },
+  {
+    "name": "Pleated Linen Wide-Leg Trousers",
+    "description": "High-waisted wide-leg trousers tailored from textured ecru linen with double front pleats, concealed hook closure, and effortless movement.",
+    "price": 108,
+    "stock": 15,
+    "category": "bottoms",
+    "subCategory": "trousers",
+    "brand": "THREADLY Atelier",
+    "images": [
+      "/images/products/linen-trousers.jpg"
+    ],
+    "variants": ["Ecru - S", "Ecru - M", "Ecru - L"],
+    "rating": 4.8,
+    "numReviews": 0,
+    "isActive": true
+  }
+]
